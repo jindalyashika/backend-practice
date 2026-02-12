@@ -1,3 +1,4 @@
+// main entry point of the Spring Boot application
 package com.example.em_project;
 
 import org.springframework.boot.SpringApplication;
